@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IFSP  Totem</title>
+<link rel="stylesheet" href="Menu_Screen.css">
+<script src="Menu_Screen.js" defer></script>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="header-logo">
+        <img src="logo-ifsp.svg" alt="Logo IFSP">
+    </div>
+    <div class="header-title">IFSP</div>
+</div>
+
+<div class="container">
+
+<div class="menu">
+
+<div class="category-tabs">
+    <div class="category-tab active" data-category="bebidas" onclick="filterCategory('bebidas')">
+        <div class="category-icon">🥤</div>
+        <span>Bebidas</span>
+    </div>
+    <div class="category-tab" data-category="acompanhamentos" onclick="filterCategory('acompanhamentos')">
+        <div class="category-icon">🍟</div>
+        <span>Acompanhamentos</span>
+    </div>
+    <div class="category-tab" data-category="sobremesas" onclick="filterCategory('sobremesas')">
+        <div class="category-icon">🍰</div>
+        <span>Sobremesas</span>
+    </div>
+</div>
+
+<div class="category" data-category="bebidas">
+<h2>🥤 Bebidas</h2>
+<div class="grid">
+
+<div class="item" onclick="addItem('Café Expresso 50ml',5)">Café Expresso 50ml<div class="price">R$ 5,00</div></div>
+<div class="item" onclick="addItem('Café Duplo 100ml',10)">Café Duplo 100ml<div class="price">R$ 10,00</div></div>
+<div class="item" onclick="addItem('Café com Leite 200ml',7)">Café com Leite 200ml<div class="price">R$ 7,00</div></div>
+<div class="item" onclick="addItem('Chá 200ml',4)">Chá 200ml<div class="price">R$ 4,00</div></div>
+<div class="item" onclick="addItem('Chá 450ml',5)">Chá 450ml<div class="price">R$ 5,00</div></div>
+<div class="item" onclick="addItem('Cappuccino 200ml',8.5)">Cappuccino 200ml<div class="price">R$ 8,50</div></div>
+<div class="item" onclick="addItem('Chocolate Quente 200ml',9)">Chocolate Quente 200ml<div class="price">R$ 9,00</div></div>
+<div class="item" onclick="addItem('Toddyinho',4.5)">Toddyinho<div class="price">R$ 4,50</div></div>
+<div class="item" onclick="addItem('Água Mineral s/ gás',3.5)">Água Mineral s/ gás<div class="price">R$ 3,50</div></div>
+<div class="item" onclick="addItem('Água Mineral c/ gás',4)">Água Mineral c/ gás<div class="price">R$ 4,00</div></div>
+<div class="item" onclick="addItem('Refrigerante lata 350ml',5)">Refrigerante lata 350ml<div class="price">R$ 5,00</div></div>
+<div class="item" onclick="addItem('Refrigerante 600ml',8)">Refrigerante 600ml<div class="price">R$ 8,00</div></div>
+<div class="item" onclick="addItem('Refrigerante 1L',10)">Refrigerante 1L<div class="price">R$ 10,00</div></div>
+<div class="item" onclick="addItem('Suco Del Valle lata',5)">Suco Del Valle lata<div class="price">R$ 5,00</div></div>
+<div class="item" onclick="addItem('Suco Prats',8)">Suco Prats<div class="price">R$ 8,00</div></div>
+<div class="item" onclick="addItem('Suco Prats Uva',9)">Suco Prats Uva<div class="price">R$ 9,00</div></div>
+<div class="item" onclick="addItem('Energético Monster',10)">Energético Monster<div class="price">R$ 10,00</div></div>
+<div class="item" onclick="addItem('Powerade 473ml',10)">Powerade 473ml<div class="price">R$ 10,00</div></div>
+
+</div>
+</div>
+
+<div class="category" data-category="acompanhamentos">
+<h2>🍟 Acompanhamentos</h2>
+<div class="grid">
+
+<div class="item" onclick="addItem('Mini Pão de Queijo (un)',1.5)">Mini Pão de Queijo (un)<div class="price">R$ 1,50</div></div>
+<div class="item" onclick="addItem('Mini Pão de Queijo (5un)',5)">Mini Pão de Queijo (5un)<div class="price">R$ 5,00</div></div>
+<div class="item" onclick="addItem('Salgado Assado/Frito',7)">Salgado Assado/Frito<div class="price">R$ 7,00</div></div>
+<div class="item" onclick="addItem('Sanduíche Natural',9)">Sanduíche Natural<div class="price">R$ 9,00</div></div>
+<div class="item" onclick="addItem('Pão com Ovo',6)">Pão com Ovo<div class="price">R$ 6,00</div></div>
+<div class="item" onclick="addItem('Misto Quente',10)">Misto Quente<div class="price">R$ 10,00</div></div>
+<div class="item" onclick="addItem('Misto Quente c/ Ovo',12)">Misto Quente c/ Ovo<div class="price">R$ 12,00</div></div>
+<div class="item" onclick="addItem('Queijo Quente',10)">Queijo Quente<div class="price">R$ 10,00</div></div>
+<div class="item" onclick="addItem('Omelete Simples',11)">Omelete Simples<div class="price">R$ 11,00</div></div>
+<div class="item" onclick="addItem('Omelete c/ Presunto e Queijo',13)">Omelete c/ Presunto e Queijo<div class="price">R$ 13,00</div></div>
+<div class="item" onclick="addItem('Pizza',10)">Pizza<div class="price">R$ 10,00</div></div>
+
+</div>
+</div>
+
+<div class="category" data-category="sobremesas">
+<h2>🍰 Sobremesas</h2>
+<div class="grid">
+
+<div class="item" onclick="addItem('Bolo',5)">Bolo<div class="price">R$ 5,00</div></div>
+<div class="item" onclick="addItem('Salada de Frutas',12)">Salada de Frutas<div class="price">R$ 12,00</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="cart show">
+<h2>🛒 Seu Pedido</h2>
+<div id="cart-items"></div>
+<div class="total">Total: R$ <span id="total">0.00</span></div>
+<button onclick="showPayment()">Confirmar Pedido</button>
+<button onclick="clearCart()">Cancelar Pedido</button>
+</div>
+
+<div class="payment-screen" id="paymentScreen">
+    <div class="payment-content">
+        <div class="payment-header">Resumo do Pedido</div>
+        <div class="payment-items">
+            <div class="payment-item-list" id="paymentItems"></div>
+            <div class="payment-total">Total: R$ <span id="paymentTotal">0.00</span></div>
+        </div>
+        <div id="pix-qr" style="display:none; text-align:center; margin-top:20px;">
+            <h3>Pague via Pix</h3>
+            <img id="qr-image" src="" alt="QR Code Pix" style="max-width:200px;">
+            <p>Escaneie o código QR com seu app bancário</p>
+            <button class="payment-btn pay-btn" onclick="confirmPixPayment()">Confirmar Pagamento Pix</button>
+        </div>
+        <div class="payment-buttons">
+            <button class="payment-btn pay-btn" onclick="selectPayment('credito')">💳 Cartão de Crédito</button>
+            <button class="payment-btn pay-btn" onclick="selectPayment('debito')">💳 Cartão de Débito</button>
+            <button class="payment-btn pay-btn" onclick="selectPayment('pix')">📱 Pix</button>
+            <button class="payment-btn back-btn" onclick="backToCart()">← Voltar</button>
+        </div>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>

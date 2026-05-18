@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Totem de Cantina — IFSP</title>
+  <link rel="stylesheet" href="Terms_Screen.css">
+  <script src="Terms_Screen.js" defer></script>
+</head>
+<body>
+
+  <div class="bg-circle bg-circle-1"></div>
+  <div class="bg-circle bg-circle-2"></div>
+  <div class="bg-circle bg-circle-3"></div>
+
+  <div class="wrapper">
+
+    <div class="hero">
+      <div class="logo-wrap">
+        <img src="logo-ifsp.svg" alt="Logo IFSP" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <div class="logo-text-fallback" style="display:none;">IFSP</div>
+      </div>
+      <div class="instituto">Instituto Federal de São Paulo — IFSP</div>
+      <h1>Totem de Autoatendimento Automatico</h1>
+      <div class="divider"></div>
+      <p>Sistema self-service desenvolvido para agilizar as compras no instituto. O aluno navega pelo cardápio, monta o pedido, paga na hora via Pix ou cartão e retira o lanche no balcão — sem armazenar nenhum dado pessoal.</p>
+    </div>
+
+    <div class="steps-card">
+      <p class="section-label">Como funciona?</p>
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-num">01</div>          <div class="step-title">Cardápio</div>
+          <div class="step-desc">O aluno navega pelas categorias e escolhe os itens com foto e preço visíveis.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>          <div class="step-title">Pagamento</div>
+          <div class="step-desc">Pagamento na hora via Pix, cartao ou dinheiro em especie.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <div class="step-title">Cozinha</div>
+          <div class="step-desc">Pedido enviado automaticamente para a tela da cozinha após o pagamento.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="advance-wrap">
+      <button class="advance-btn" onclick="abrirTermos()">
+        Avançar <span>→</span>
+      </button>
+    </div>
+
+    <div class="footer-note">Desenvolvido por: Cauê Alberto, Leonardo Rodrigues e Kellvin Augusto · IFSP SJRP · 2026</div>
+
+  </div>
+
+  <div class="modal-backdrop" id="modalTermos">
+    <div class="modal-card">
+
+      <div class="modal-header">
+        <div class="tag">Instituto Federal de São Paulo — IFSP</div>
+        <h2>📄 Termos de Uso</h2>
+        <p>Leia com atenção antes de continuar</p>
+      </div>
+
+      <div class="privacy-banner">
+        <strong>🔒 Aviso de Privacidade</strong>
+        Nós, desenvolvedores deste sistema, declaramos que não coletamos, armazenamos, compartilhamos ou utilizamos nenhum dado pessoal seu. Nenhum nome, CPF, matrícula, dado de pagamento ou informação de identificação é salvo após a conclusão da sua transação. Sua privacidade é total.
+      </div>
+
+      <div class="modal-body">
+
+        <div class="term-section">
+          <h3><span class="term-num">1</span> O que é esse totem</h3>
+          <p>Esse totem é um sistema de autoatendimento instalado na cantina escolar com o objetivo de facilitar e agilizar a compra de alimentos e bebidas. Por meio dele, você consegue visualizar o cardápio completo, montar seu pedido e realizar o pagamento sem precisar enfrentar fila ou depender de um atendente para cada etapa do processo.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">2</span> Aceitação dos termos</h3>
+          <p>Ao tocar em "Aceitar e continuar", você confirma que leu e entendeu todos os termos descritos neste documento e concorda em respeitá-los durante o uso do sistema. Caso não concorde, não prossiga e procure um atendente.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">3</span> Pagamento</h3>
+          <p>O pagamento é realizado exclusivamente via Pix ou cartão de débito e crédito. O sistema não aceita dinheiro em espécie.</p>
+          <p>Após a confirmação do pagamento, o pedido entra imediatamente para a fila da cozinha e não pode ser cancelado ou alterado.</p>
+          <p>Em caso de falha técnica com débito sem confirmação, o estorno ocorre automaticamente em até 3 dias úteis.</p>
+          <p>O totem não armazena nenhum dado do cartão, conta ou chave Pix após a transação.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">4</span> Retirada do pedido</h3>
+          <p>Após o pagamento, o totem imprime um ticket com os itens e um código único de retirada. Guarde o ticket até retirar seu lanche no balcão.</p>
+          <p>Pedidos não retirados em até 30 minutos são considerados abandonados. A cantina não se responsabiliza por reposição ou reembolso nesses casos.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">5</span> Privacidade e proteção de dados</h3>
+          <p>Este sistema está em conformidade com a LGPD — Lei nº 13.709/2018. Nenhum dado pessoal é coletado, armazenado ou compartilhado em nenhuma etapa.</p>
+          <p>O totem não possui câmera facial, leitor biométrico ou rastreamento individual. Dados de pagamento são processados pela operadora e descartados imediatamente após aprovação.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">6</span> Alergias e restrições alimentares</h3>
+          <p>É responsabilidade do usuário verificar se os produtos escolhidos são adequados para o seu consumo, levando em conta alergias, intolerâncias ou restrições médicas e religiosas. Em caso de dúvida, consulte um atendente antes de finalizar o pedido.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">7</span> Uso adequado do totem</h3>
+          <p>O totem é de uso coletivo e deve ser tratado com respeito. É proibido tentar danificar, adulterar ou burlar qualquer funcionalidade do sistema.</p>
+          <p>Em caso de mau funcionamento, não insista. Informe um atendente imediatamente para evitar cobranças indevidas.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">8</span> Disponibilidade do sistema</h3>
+          <p>O totem está disponível durante o horário de funcionamento da cantina e pode ficar indisponível por manutenção, falha técnica ou falta de energia. Nesses casos, o atendimento será realizado pelo balcão.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">9</span> Alterações no cardápio e preços</h3>
+          <p>Os preços e disponibilidade dos produtos podem ser alterados a qualquer momento sem aviso prévio. O preço válido é sempre o exibido na tela no momento da finalização do pedido.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">10</span> Uso por menores de idade</h3>
+          <p>O uso é autorizado pela instituição. Ao utilizar o sistema, presume-se autorização dos pais ou responsáveis legais para realizar compras na cantina.</p>
+        </div>
+
+        <div class="term-section">
+          <h3><span class="term-num">11</span> Contato e suporte</h3>
+          <p>Em caso de problemas com o pedido ou cobrança indevida, procure um atendente da cantina ou dirija-se à secretaria da escola.</p>
+        </div>
+
+      </div>
+
+      <div class="modal-footer">
+        <div class="terms-agreement">
+          <p class="agreement-title">Para continuar, você deve concordar com:</p>
+          <div class="agreement-checkbox-group">
+            <label class="checkbox-item">
+              <input type="checkbox" id="check1" onchange="verificarCheckboxes()">
+              <span class="checkbox-label">Concordo em <strong>não danificar ou adulterar</strong> o totem de autoatendimento</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" id="check2" onchange="verificarCheckboxes()">
+              <span class="checkbox-label">Concordo que <strong>não posso cancelar</strong> o pedido após o pagamento ser confirmado</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" id="check3" onchange="verificarCheckboxes()">
+              <span class="checkbox-label">Concordo que sou <strong>responsável</strong> por verificar alergias e restrições alimentares</span>
+            </label>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn-recusar" onclick="fecharTermos()">✕ Recusar</button>
+          <button class="btn-aceitar" id="btnAceitar" onclick="aceitar()" disabled>✔ Aceitar e continuar →</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="page-overlay" id="pageOverlay"></div>
+
+  <script src="Terms_Screen.js" defer></script>
+</body>
+</html>

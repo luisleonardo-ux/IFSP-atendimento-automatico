@@ -1,0 +1,32 @@
+Termos de uso do meu site lindo:
+
+*feito pelo chat, revisar depois !!!!!!!!!!!!
+
+
+1. Objetivo do sistema
+
+Este sistema tem como finalidade permitir que alunos e usuários realizem pedidos na cantina de forma rápida e organizada por meio de um totem de autoatendimento.
+
+2. Funcionamento do serviço
+
+Ao utilizar este sistema, o usuário poderá selecionar itens disponíveis no cardápio, revisar seu pedido e confirmar a compra diretamente pelo totem.
+
+3. Responsabilidade do usuário
+
+O usuário é responsável por conferir atentamente os itens selecionados antes de finalizar o pedido. Após a confirmação, o pedido será processado conforme registrado no sistema.
+
+4. Processamento dos pedidos
+
+Uma vez confirmado, o pedido será enviado à cantina para preparo. Alterações ou cancelamentos podem não ser possíveis após a finalização.
+
+5. Uso adequado
+
+O sistema deve ser utilizado de forma adequada e respeitosa, exclusivamente para a realização de pedidos da cantina.
+
+6. Dados e privacidade
+
+Este sistema não realiza coleta de dados pessoais sensíveis. As informações utilizadas são restritas apenas ao processamento do pedido.
+
+7. Aceite dos termos
+
+Ao selecionar a opção “Aceito os Termos de Uso”, o usuário confirma que leu e concorda com as condições acima, permitindo o uso completo do sistema

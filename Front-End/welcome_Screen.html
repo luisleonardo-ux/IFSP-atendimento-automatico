@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IFSP Totem — Bem-vindo</title>
+<link rel="stylesheet" href="welcome_Screen.css">
+<script src="welcome_Screen.js" defer></script>
+</head>
+<body>
+
+    <div class="bg-circle bg-circle-1"></div>
+    <div class="bg-circle bg-circle-2"></div>
+    <div class="bg-circle bg-circle-3"></div>
+
+    <div class="welcome-card">
+
+        <div class="logo-wrap">
+            <img src="logo-ifsp.svg" alt="Logo IFSP" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <div class="logo-text-fallback" style="display:none;">IFSP</div>
+        </div>
+
+        <div class="ifsp-title">IFSP</div>
+        <div class="ifsp-subtitle">Instituto Federal de São Paulo</div>
+
+        <div class="divider"></div>
+
+        <div class="welcome-msg">Bem-vindo ao nosso Totem! 👋</div>
+        <div class="welcome-desc">
+            Faça seu pedido de forma rápida e fácil.<br>
+            Toque no botão abaixo para começar.
+        </div>
+
+        <button id="startButton" class="touch-btn" type="button">
+            <span class="touch-icon">👆</span>
+            Toque para iniciar
+        </button>
+
+    </div>
+
+    <div class="footer-note">Toque em qualquer lugar da tela para continuar</div>
+
+    <div class="overlay" id="overlay"></div>
+
+</body>
+</html>
